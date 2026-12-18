@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://the-massage-hongdae.xyz/sitemap.xml
-Sitemap: https://the-massage-hongdae.xyz/sitemap-pages.xml
 Sitemap: https://the-massage-hongdae.xyz/sitemap-index.xml
+
+Sitemap: https://the-massage-hongdae.xyz/sitemap-pages.xml
